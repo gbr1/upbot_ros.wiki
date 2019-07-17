@@ -42,6 +42,10 @@
     `$ git clone https://github.com/gbr1/bosch_imu_driver.git`<br>
     `$ git clone https://github.com/intel-ros/realsense.git`<br>
     `$ git clone https://github.com/pal-robotics/ddynamic_reconfigure.git`<br>
+3. Checkout Realsense ROS 2.2.5:<br>
+    `$ cd realsense`<br>
+    `$ git checkout tags/2.2.5`<br>
+    `$ cd ..`<br>
 
 # 4. Build UPbot workspace
 1. **update** ros dependencies typing:<br>
