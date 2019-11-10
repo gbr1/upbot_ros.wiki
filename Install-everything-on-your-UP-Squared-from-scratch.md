@@ -31,8 +31,9 @@ Then follow steps in this guide: [official Intel Realsense guide](https://github
 Open terminal and type:<br>
 `$ cd ~/catkin_ws/src/`<br>
 `$ git clone https://github.com/intel-ros/realsense.git`<br>
-`$ git clone https://github.com/pal-robotics/ddynamic_reconfigure.git`<br>
 `$ cd ..`<br>
+`$ rosdep update`<br>
+`$ rosdep install --from-paths src --ignore-src -r -y`<br>
 `$ catkin_make -DCATKIN_ENABLE_TESTING=False -DCMAKE_BUILD_TYPE=Release`<br>
 `$ catkin_make install`<br>
 Test typing:<br>
