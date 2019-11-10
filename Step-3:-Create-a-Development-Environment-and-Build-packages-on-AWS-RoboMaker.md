@@ -40,7 +40,7 @@
     `$ git clone https://github.com/gbr1/erwhi-hedgehog-ros.git`<br>
     `$ git clone https://github.com/gbr1/sengi_ros.git`<br>
     `$ git clone https://github.com/gbr1/bosch_imu_driver.git`<br>
-    `$ git clone https://github.com//IntelRealSense/realsense-ros.git`<br>
+    `$ git clone https://github.com/IntelRealSense/realsense-ros.git`<br>
 
 3. Checkout Realsense ROS 2.2.9:<br>
     `$ cd realsense-ros`<br>
